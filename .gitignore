@@ -20,12 +20,12 @@
 /runtime/dev2/Terrasoft.Configuration/Terrasoft.Configuration.ODataEntities.csproj
 
 # --- Creatio: allow our custom package UsrYachts ---
-#!/creatio/
-#!/creatio/Terrasoft.Configuration/
-#!/creatio/Terrasoft.Configuration/Pkg/
-#!/creatio/Terrasoft.Configuration/Pkg/UsrYachts/
-#!/creatio/Terrasoft.Configuration/Pkg/UsrYachts/**
-#/creatio-instruction.iml
-#/tools/clio-docker/volumes/
-#/8.3.2.4199_StudioNet8_Softkey_PostgreSQL_ENU.zip
-#/casts.sql
+!/creatio/
+!/creatio/Terrasoft.Configuration/
+!/creatio/Terrasoft.Configuration/Pkg/
+!/creatio/Terrasoft.Configuration/Pkg/UsrYachts/
+!/creatio/Terrasoft.Configuration/Pkg/UsrYachts/**
+/creatio-instruction.iml
+/tools/clio-docker/volumes/
+/8.3.2.4199_StudioNet8_Softkey_PostgreSQL_ENU.zip
+/casts.sql
