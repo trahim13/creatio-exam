@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "4f00780e-6c96-4449-a1a0-0a9f4386192a",
+    "Name": "UsrYachtRentalMiniPage",
+    "ModifiedOnUtc": "\/Date(1774113648000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacht rental mini page"
+  }
+}

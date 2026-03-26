@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "c56ace00-ecfa-22dd-f4f1-a728f72748f6",
+    "Name": "EnableTRSysAdminUnitRoot",
+    "DBEngineType": 2,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1774097208000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

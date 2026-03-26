@@ -1,0 +1,52 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "5539d54d-2122-4da2-8e7c-c216424c25fb"
+        },
+        {
+          "SchemaColumnUId": "313ebe81-7631-da80-71c1-9cdc8cd405f3",
+          "Value": "#6b34eb"
+        },
+        {
+          "SchemaColumnUId": "e86949e7-1ee6-4277-8e20-982a9c673fdb",
+          "Value": false
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "8ac1fb1b-b20c-4c43-9024-6d376f41deea"
+        },
+        {
+          "SchemaColumnUId": "313ebe81-7631-da80-71c1-9cdc8cd405f3",
+          "Value": "#34ebc9"
+        },
+        {
+          "SchemaColumnUId": "e86949e7-1ee6-4277-8e20-982a9c673fdb",
+          "Value": false
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "ea44fc16-28b0-4024-8e04-6f65598640ff"
+        },
+        {
+          "SchemaColumnUId": "313ebe81-7631-da80-71c1-9cdc8cd405f3",
+          "Value": "#eb4034"
+        },
+        {
+          "SchemaColumnUId": "e86949e7-1ee6-4277-8e20-982a9c673fdb",
+          "Value": true
+        }
+      ]
+    }
+  ]
+}

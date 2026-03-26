@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "ecd8e9a7-be38-4587-b6c2-ebeae37f5465",
+    "Name": "UsrCalcAverageTicketPriceProcess",
+    "ModifiedOnUtc": "\/Date(1774195745000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Calc average ticket price process",
+    "DependsOn": []
+  }
+}

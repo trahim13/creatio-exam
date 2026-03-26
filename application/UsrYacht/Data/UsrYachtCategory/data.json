@@ -1,0 +1,100 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "103ab88e-e882-4310-b832-ee909362d90d"
+        },
+        {
+          "SchemaColumnUId": "770953fd-a93d-3d97-3fe8-ff7b4e9f1825",
+          "Value": "#fcba03"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "5f2aff17-83dd-4ff5-9d45-38be8f13e683"
+        },
+        {
+          "SchemaColumnUId": "770953fd-a93d-3d97-3fe8-ff7b4e9f1825",
+          "Value": "#03fc49"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "72b82b2a-eb49-4b22-bba6-789b81bb4217"
+        },
+        {
+          "SchemaColumnUId": "770953fd-a93d-3d97-3fe8-ff7b4e9f1825",
+          "Value": "#f55a42"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "818fd760-52e9-4b00-9b2f-1904275512b3"
+        },
+        {
+          "SchemaColumnUId": "770953fd-a93d-3d97-3fe8-ff7b4e9f1825",
+          "Value": "#adf542"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "b6b753a0-3969-4f60-b289-e5a17ea5d8c3"
+        },
+        {
+          "SchemaColumnUId": "770953fd-a93d-3d97-3fe8-ff7b4e9f1825",
+          "Value": "#42cef5"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "c78dcce0-667c-44b0-88fd-18febb225f2d"
+        },
+        {
+          "SchemaColumnUId": "770953fd-a93d-3d97-3fe8-ff7b4e9f1825",
+          "Value": "#030bfc"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "e114e3e2-a101-4885-ac85-4c35623c2989"
+        },
+        {
+          "SchemaColumnUId": "770953fd-a93d-3d97-3fe8-ff7b4e9f1825",
+          "Value": "#c542f5"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "ea153ad4-cf91-420c-a570-42330224727e"
+        },
+        {
+          "SchemaColumnUId": "770953fd-a93d-3d97-3fe8-ff7b4e9f1825",
+          "Value": "#fc033d"
+        }
+      ]
+    }
+  ]
+}

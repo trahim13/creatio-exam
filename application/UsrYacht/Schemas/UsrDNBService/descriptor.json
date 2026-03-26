@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "46a02442-79da-4a83-81a2-523dedeeb5d5",
+    "Name": "UsrDNBService",
+    "ModifiedOnUtc": "\/Date(1774339585000)\/",
+    "ManagerName": "ServiceSchemaManager",
+    "Caption": "https://api.service.dnb.com",
+    "DependsOn": []
+  }
+}

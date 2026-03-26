@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "64326c19-7446-4f39-b557-3bd2e45dc1d9",
+    "Name": "UsrGetCompanyInfoMainProcess",
+    "ModifiedOnUtc": "\/Date(1774341660000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Get company info main process",
+    "DependsOn": []
+  }
+}

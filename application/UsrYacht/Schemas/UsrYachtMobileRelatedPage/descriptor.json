@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "f31e5676-fd86-44c5-a0d3-b0c54f91c92a",
+    "Name": "UsrYachtMobileRelatedPage",
+    "ModifiedOnUtc": "\/Date(1774011902000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Yacht (Mobile page settings)",
+    "DependsOn": []
+  }
+}

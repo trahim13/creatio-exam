@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "390de64d-7edf-61e0-5c8d-de43f6b0ab07",
+    "Name": "DeleteTrafficLight",
+    "DBEngineType": 2,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1773998218000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

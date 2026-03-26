@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "06bdbc9f-a608-4297-a5b9-a7eb11987a95",
+    "Name": "UsrSaveAccountDataSubProcess",
+    "ModifiedOnUtc": "\/Date(1774343237000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Save account data sub process",
+    "DependsOn": []
+  }
+}

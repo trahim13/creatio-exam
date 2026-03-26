@@ -1,0 +1,8 @@
+﻿{
+  "Properties": {
+    "AddonName": "BusinessRule",
+    "CreatedInVersion": "8.3.2.4199",
+    "TargetSchemaManagerName": "EntitySchemaManager",
+    "TargetSchemaUId": "b87c7f4b-13c4-4d49-990d-828626b9a7b3"
+  }
+}

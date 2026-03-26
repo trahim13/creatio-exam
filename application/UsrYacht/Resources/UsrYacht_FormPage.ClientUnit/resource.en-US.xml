@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Yacht form page" />
+			<Item Name="LocalizableStrings.CalcAvgTicketPriceMenuItem_caption.Value" Value="Start average ticket price calculation process" />
+			<Item Name="LocalizableStrings.ExpansionPanel_jg3pui8_title.Value" Value="Yacht rental" />
+			<Item Name="LocalizableStrings.GridDetailAddBtn_06wrrvk_caption.Value" Value="New" />
+			<Item Name="LocalizableStrings.GridDetailExportDataBtn_jwmf8vw_caption.Value" Value="Export to Excel" />
+			<Item Name="LocalizableStrings.GridDetailImportDataBtn_5t4ej0u_caption.Value" Value="Data import" />
+			<Item Name="LocalizableStrings.GridDetailRefreshBtn_dy9y804_caption.Value" Value="Refresh" />
+			<Item Name="LocalizableStrings.GridDetailSearchFilter_jqhst18_placeholder.Value" Value="Search" />
+			<Item Name="LocalizableStrings.GridDetailSettingsBtn_l0auigl_caption.Value" Value="Actions" />
+			<Item Name="LocalizableStrings.Input_alknw6t_label.Value" Value="Text" />
+			<Item Name="LocalizableStrings.ManagerEmail_label.Value" Value="Manager Email" />
+			<Item Name="LocalizableStrings.MultiSelect_7iyrjhc_label.Value" Value="Category" />
+			<Item Name="LocalizableStrings.MyActionsButton_caption.Value" Value="Actions" />
+			<Item Name="LocalizableStrings.PriceCannotBeLess.Value" Value="Price cannot be less than 200" />
+			<Item Name="LocalizableStrings.PushMeButton_caption.Value" Value="Push me!" />
+			<Item Name="LocalizableStrings.RunWebServiceMaxPriceMenuItem_caption.Value" Value="Run calc max price web service" />
+			<Item Name="LocalizableStrings.UsrPassengersCountCannotBeLess.Value" Value="Passengers сount сannot be less 2" />
+			<Item Name="LocalizableStrings.addRecord_0hhm7z9_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_0v4svm1_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_4dj4lpe_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_lwj1ey5_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_taj5oyy_caption.Value" Value="Add new" />
+		</Items>
+	</Group>
+</Resources>
